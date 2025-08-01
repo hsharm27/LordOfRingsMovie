@@ -1,0 +1,557 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		CE7CE7C82E3CDE0D00748E55 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CE7CE7AF2E3CDE0B00748E55 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CE7CE7B62E3CDE0B00748E55;
+			remoteInfo = LordOfTheRings;
+		};
+		CE7CE7D22E3CDE0D00748E55 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CE7CE7AF2E3CDE0B00748E55 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CE7CE7B62E3CDE0B00748E55;
+			remoteInfo = LordOfTheRings;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		CE7CE7B72E3CDE0B00748E55 /* LordOfTheRings.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LordOfTheRings.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CE7CE7C72E3CDE0D00748E55 /* LordOfTheRingsTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LordOfTheRingsTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		CE7CE7D12E3CDE0D00748E55 /* LordOfTheRingsUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LordOfTheRingsUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		CE7CE7B92E3CDE0B00748E55 /* LordOfTheRings */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = LordOfTheRings;
+			sourceTree = "<group>";
+		};
+		CE7CE7CA2E3CDE0D00748E55 /* LordOfTheRingsTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = LordOfTheRingsTests;
+			sourceTree = "<group>";
+		};
+		CE7CE7D42E3CDE0D00748E55 /* LordOfTheRingsUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = LordOfTheRingsUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CE7CE7B42E3CDE0B00748E55 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CE7CE7C42E3CDE0D00748E55 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CE7CE7CE2E3CDE0D00748E55 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		CE7CE7AE2E3CDE0B00748E55 = {
+			isa = PBXGroup;
+			children = (
+				CE7CE7B92E3CDE0B00748E55 /* LordOfTheRings */,
+				CE7CE7CA2E3CDE0D00748E55 /* LordOfTheRingsTests */,
+				CE7CE7D42E3CDE0D00748E55 /* LordOfTheRingsUITests */,
+				CE7CE7B82E3CDE0B00748E55 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CE7CE7B82E3CDE0B00748E55 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CE7CE7B72E3CDE0B00748E55 /* LordOfTheRings.app */,
+				CE7CE7C72E3CDE0D00748E55 /* LordOfTheRingsTests.xctest */,
+				CE7CE7D12E3CDE0D00748E55 /* LordOfTheRingsUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		CE7CE7B62E3CDE0B00748E55 /* LordOfTheRings */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CE7CE7DB2E3CDE0D00748E55 /* Build configuration list for PBXNativeTarget "LordOfTheRings" */;
+			buildPhases = (
+				CE7CE7B32E3CDE0B00748E55 /* Sources */,
+				CE7CE7B42E3CDE0B00748E55 /* Frameworks */,
+				CE7CE7B52E3CDE0B00748E55 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				CE7CE7B92E3CDE0B00748E55 /* LordOfTheRings */,
+			);
+			name = LordOfTheRings;
+			packageProductDependencies = (
+			);
+			productName = LordOfTheRings;
+			productReference = CE7CE7B72E3CDE0B00748E55 /* LordOfTheRings.app */;
+			productType = "com.apple.product-type.application";
+		};
+		CE7CE7C62E3CDE0D00748E55 /* LordOfTheRingsTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CE7CE7DE2E3CDE0D00748E55 /* Build configuration list for PBXNativeTarget "LordOfTheRingsTests" */;
+			buildPhases = (
+				CE7CE7C32E3CDE0D00748E55 /* Sources */,
+				CE7CE7C42E3CDE0D00748E55 /* Frameworks */,
+				CE7CE7C52E3CDE0D00748E55 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CE7CE7C92E3CDE0D00748E55 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				CE7CE7CA2E3CDE0D00748E55 /* LordOfTheRingsTests */,
+			);
+			name = LordOfTheRingsTests;
+			packageProductDependencies = (
+			);
+			productName = LordOfTheRingsTests;
+			productReference = CE7CE7C72E3CDE0D00748E55 /* LordOfTheRingsTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		CE7CE7D02E3CDE0D00748E55 /* LordOfTheRingsUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CE7CE7E12E3CDE0D00748E55 /* Build configuration list for PBXNativeTarget "LordOfTheRingsUITests" */;
+			buildPhases = (
+				CE7CE7CD2E3CDE0D00748E55 /* Sources */,
+				CE7CE7CE2E3CDE0D00748E55 /* Frameworks */,
+				CE7CE7CF2E3CDE0D00748E55 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CE7CE7D32E3CDE0D00748E55 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				CE7CE7D42E3CDE0D00748E55 /* LordOfTheRingsUITests */,
+			);
+			name = LordOfTheRingsUITests;
+			packageProductDependencies = (
+			);
+			productName = LordOfTheRingsUITests;
+			productReference = CE7CE7D12E3CDE0D00748E55 /* LordOfTheRingsUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		CE7CE7AF2E3CDE0B00748E55 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					CE7CE7B62E3CDE0B00748E55 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					CE7CE7C62E3CDE0D00748E55 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = CE7CE7B62E3CDE0B00748E55;
+					};
+					CE7CE7D02E3CDE0D00748E55 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = CE7CE7B62E3CDE0B00748E55;
+					};
+				};
+			};
+			buildConfigurationList = CE7CE7B22E3CDE0B00748E55 /* Build configuration list for PBXProject "LordOfTheRings" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = CE7CE7AE2E3CDE0B00748E55;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = CE7CE7B82E3CDE0B00748E55 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CE7CE7B62E3CDE0B00748E55 /* LordOfTheRings */,
+				CE7CE7C62E3CDE0D00748E55 /* LordOfTheRingsTests */,
+				CE7CE7D02E3CDE0D00748E55 /* LordOfTheRingsUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CE7CE7B52E3CDE0B00748E55 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CE7CE7C52E3CDE0D00748E55 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CE7CE7CF2E3CDE0D00748E55 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		CE7CE7B32E3CDE0B00748E55 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CE7CE7C32E3CDE0D00748E55 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CE7CE7CD2E3CDE0D00748E55 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		CE7CE7C92E3CDE0D00748E55 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CE7CE7B62E3CDE0B00748E55 /* LordOfTheRings */;
+			targetProxy = CE7CE7C82E3CDE0D00748E55 /* PBXContainerItemProxy */;
+		};
+		CE7CE7D32E3CDE0D00748E55 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CE7CE7B62E3CDE0B00748E55 /* LordOfTheRings */;
+			targetProxy = CE7CE7D22E3CDE0D00748E55 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		CE7CE7D92E3CDE0D00748E55 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		CE7CE7DA2E3CDE0D00748E55 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		CE7CE7DC2E3CDE0D00748E55 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"LordOfTheRings/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = test.LordOfTheRings;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CE7CE7DD2E3CDE0D00748E55 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"LordOfTheRings/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = test.LordOfTheRings;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		CE7CE7DF2E3CDE0D00748E55 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = test.LordOfTheRingsTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LordOfTheRings.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/LordOfTheRings";
+			};
+			name = Debug;
+		};
+		CE7CE7E02E3CDE0D00748E55 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = test.LordOfTheRingsTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LordOfTheRings.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/LordOfTheRings";
+			};
+			name = Release;
+		};
+		CE7CE7E22E3CDE0D00748E55 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = test.LordOfTheRingsUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = LordOfTheRings;
+			};
+			name = Debug;
+		};
+		CE7CE7E32E3CDE0D00748E55 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = test.LordOfTheRingsUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = LordOfTheRings;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CE7CE7B22E3CDE0B00748E55 /* Build configuration list for PBXProject "LordOfTheRings" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CE7CE7D92E3CDE0D00748E55 /* Debug */,
+				CE7CE7DA2E3CDE0D00748E55 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CE7CE7DB2E3CDE0D00748E55 /* Build configuration list for PBXNativeTarget "LordOfTheRings" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CE7CE7DC2E3CDE0D00748E55 /* Debug */,
+				CE7CE7DD2E3CDE0D00748E55 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CE7CE7DE2E3CDE0D00748E55 /* Build configuration list for PBXNativeTarget "LordOfTheRingsTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CE7CE7DF2E3CDE0D00748E55 /* Debug */,
+				CE7CE7E02E3CDE0D00748E55 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CE7CE7E12E3CDE0D00748E55 /* Build configuration list for PBXNativeTarget "LordOfTheRingsUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CE7CE7E22E3CDE0D00748E55 /* Debug */,
+				CE7CE7E32E3CDE0D00748E55 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = CE7CE7AF2E3CDE0B00748E55 /* Project object */;
+}
