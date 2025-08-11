@@ -26,16 +26,17 @@ class MoviesViewModelTests: XCTestCase {
         viewModel = nil
         cancellables.removeAll()
     }
-
+    
     func testFetchMoviesSuccess() {
         let expectation = self.expectation(description: "Movies fetched")
-        viewModel.$state.dropFirst().sink { state in
-            if case .success(let movies) = state {
-                XCTAssertFalse(movies.isEmpty)
-                expectation.fulfill()
-            }
-        }.store(in: &cancellables)
-       viewModel.fetchMovies()
+        viewModel.$state
+            .dropFirst()
+            .sink { state in
+                if case .success(let movies) = state {
+                    XCTAssertFalse(movies.isEmpty)
+                    expectation.fulfill()
+                }
+            }.store(in: &cancellables)
         waitForExpectations(timeout: 2)
     }
 

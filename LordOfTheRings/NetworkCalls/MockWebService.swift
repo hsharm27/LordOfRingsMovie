@@ -45,7 +45,6 @@ class MockWebService: WebServiceProtocol {
     
     func loadMockJSONFile<T: Decodable>(_ filename: String, type: T.Type) -> AnyPublisher<T, Error> {
         Future<T, Error> { promise in
-            DispatchQueue.global().async {
                 do {
                     guard let url = Bundle(for: MockWebService.self).url(forResource: filename, withExtension: "json") else {
                         throw NSError(domain: "FileError", code: 2, userInfo: [NSLocalizedDescriptionKey: "File not found"])
@@ -58,7 +57,6 @@ class MockWebService: WebServiceProtocol {
                     promise(.failure(error))
                 }
             }
-        }
         .eraseToAnyPublisher()
     }
 }

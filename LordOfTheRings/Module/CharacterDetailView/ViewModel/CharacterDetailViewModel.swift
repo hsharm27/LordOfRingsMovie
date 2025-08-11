@@ -40,7 +40,6 @@ class CharacterDetailViewModel:  BaseViewModel<Quotes> {
                       break
                   }
               }, receiveValue: { [weak self] filteredQuotes in
-                  print(filteredQuotes)
                   if filteredQuotes.isEmpty {
                       self?.setEmpty()
                   } else {
