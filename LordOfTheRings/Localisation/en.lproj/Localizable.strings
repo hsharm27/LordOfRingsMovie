@@ -1,0 +1,27 @@
+/* 
+  Localizable.strings
+  LordofTheRings
+
+  Created by Harsh on 06/08/25.
+  
+*/
+
+badRequest = "Bad Request";
+unAuthorized = "UnAuthorized";
+internal_server_error = "Internal Server Error";
+no_internet_connection = "No Internet Connection";
+invalid_URL = "Invalid URL";
+unexpected_status_code = "Unexpected Status Code";
+unknown_error = "Unknown Error";
+loading_quotes = "Loading Quotes...";
+loading_characters = "Loading Characters...";
+loading_movies = "Loading Movies...";
+no_movies_available = "No Movies Available";
+no_characters = "No Characters Available";
+no_quotes_available = "No Quotes Available";
+quotes = "Quotes";
+characters = "Characters";
+loading = "Loading...";
+no_characters_found = "No Characters Found";
+movies_title = "Movies 🎬";
+character_quotes = "Character Quotes";

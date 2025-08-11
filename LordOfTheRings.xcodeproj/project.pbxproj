@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		CE422BF82E45AB3000FA8525 /* README.MD in Resources */ = {isa = PBXBuildFile; fileRef = CE422BF72E45AB3000FA8525 /* README.MD */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		CE7CE7C82E3CDE0D00748E55 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -24,6 +28,7 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		CE422BF72E45AB3000FA8525 /* README.MD */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.MD; sourceTree = "<group>"; };
 		CE7CE7B72E3CDE0B00748E55 /* LordOfTheRings.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LordOfTheRings.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		CE7CE7C72E3CDE0D00748E55 /* LordOfTheRingsTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LordOfTheRingsTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		CE7CE7D12E3CDE0D00748E55 /* LordOfTheRingsUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LordOfTheRingsUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -75,6 +80,7 @@
 		CE7CE7AE2E3CDE0B00748E55 = {
 			isa = PBXGroup;
 			children = (
+				CE422BF72E45AB3000FA8525 /* README.MD */,
 				CE7CE7B92E3CDE0B00748E55 /* LordOfTheRings */,
 				CE7CE7CA2E3CDE0D00748E55 /* LordOfTheRingsTests */,
 				CE7CE7D42E3CDE0D00748E55 /* LordOfTheRingsUITests */,
@@ -212,6 +218,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				CE422BF82E45AB3000FA8525 /* README.MD in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
