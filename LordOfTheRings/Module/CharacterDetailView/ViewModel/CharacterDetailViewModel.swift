@@ -28,8 +28,6 @@ class CharacterDetailViewModel:  BaseViewModel<Quotes> {
     /// filters them by the character ID, and updates the view state accordingly.
     /// - Parameter characterID: The ID of the character for which to fetch quotes. 
     func fetchQuotes(for characterID: String) {
-        print(characterID)
-        
           setLoading()
           webService.request(endPoint: .quote, type: QuoteModel.self, httpMethod: .get)
               .receive(on: DispatchQueue.main)

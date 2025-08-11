@@ -18,8 +18,15 @@ class CharactersViewModelTests: XCTestCase {
     override func setUp() {
         super.setUp()
         mockWebService = MockWebService()
-        movie = Movie(id: "1", name: "Test Movie")
+        movie = Movie(id: "5cd95395de30eff6ebccde5b", name: "Test Movie")
         viewModel = CharactersViewModel(webService: mockWebService, movie: movie)
+    }
+    
+    override func tearDown() {
+        super.tearDown()
+        mockWebService = nil
+        viewModel = nil
+        cancellables.removeAll()
     }
 
     func testFetchCharactersSuccess() {
@@ -30,7 +37,7 @@ class CharactersViewModelTests: XCTestCase {
                 expectation.fulfill()
             }
         }.store(in: &cancellables)
-        viewModel.fetchCharactersForMovieQuotes(movieID: "5cd95395de30eff6ebccde5b")
+        viewModel.fetchCharactersForMovieQuotes(movieID: movie.id)
         waitForExpectations(timeout: 2)
     }
     

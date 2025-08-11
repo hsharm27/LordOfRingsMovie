@@ -38,7 +38,7 @@ class CharacterDetailViewModelTests: XCTestCase {
                 expectation.fulfill()
             }
         }.store(in: &cancellables)
-        viewModel.fetchQuotes(for: "5cd99d4bde30eff6ebccfc07")
+        viewModel.fetchQuotes(for: character.id)
         waitForExpectations(timeout: 2)
     }
 
